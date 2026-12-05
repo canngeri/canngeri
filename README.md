@@ -1,4 +1,4 @@
-# cangeri
+# canngeri
 <p align="center">
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzhwMHI5OHM4c2s0YjNyOWVpc3cxMGx2MmM4OXlka2V4bGNwZWFmeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YAFHiM4HdYyM8dojg4/giphy.gif" alt="Coding Cat" width="400" style="border-radius: 10px;" />
 </p>
